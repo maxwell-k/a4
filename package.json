@@ -30,7 +30,7 @@
     "puppeteer-core": "^26.0.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "pdfjs-dist": "6.5.438"
   },
   "engines": {
